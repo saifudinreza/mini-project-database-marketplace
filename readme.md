@@ -11,7 +11,7 @@ Database design for digital product marketplace including:
 
 ## 🗂 ERD
 
-See folder `/erd`
+See folder `./erd`
 
 ## 🛠 Tech Stack
 
